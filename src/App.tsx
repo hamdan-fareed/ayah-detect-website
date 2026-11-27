@@ -115,7 +115,7 @@ const MainShowcase: React.FC = () => {
             [ DEPLOYMENT REPOSITORY ]
           </span>
           <h2 className="font-serif-book text-3xl sm:text-4xl text-[#121413] font-normal tracking-tight mb-3 select-none">
-            Install the Companion
+            Install the App
           </h2>
           <p className="text-xs sm:text-sm text-[#50615B] leading-relaxed">
             No account creation required. No data collected. Works immediately upon installation.
